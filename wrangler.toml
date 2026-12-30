@@ -1,11 +1,8 @@
 name = "right2know"
-compatibility_date = "2025-01-01"
-pages_build_output_dir = "./dist"
+main = "src/worker.js"
+compatibility_date = "2026-01-01"
 
-# Optional AI rate-limit binding:
-# Create a KV namespace in Cloudflare, then uncomment and replace the ID below.
-# [[kv_namespaces]]
-# binding = "RATE_LIMIT"
-# id = "YOUR_KV_NAMESPACE_ID"
 [assets]
 directory = "./dist"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
